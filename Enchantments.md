@@ -44,7 +44,7 @@ Enchantments offer a wide variety of effects, including but not limited to:
 Enchantments can be applied through several methods:
 
 1. **Enchantment Scrolls** - Single-use items that apply a specific enchantment (example: Enchantment: Dragonkind)
-2. **Enchanting Table** - A workbench that allows skilled enchanters to apply enchantments
+2. **Enchanting Table** - A workbench that allows skilled enchanters to apply enchantments --- TBD
 3. **Quest Rewards** - Some quests may reward pre-enchanted items
 
 ## Stacking Rules
