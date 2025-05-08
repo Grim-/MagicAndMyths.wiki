@@ -4,6 +4,7 @@ This page catalogs all special items available in the mod.
 
 ## Artifacts Table
 
+
 | ID | Name | Type | Market Value | Description | Effect |
 |---|---|---|:---:|---|---|
 | Artifact_BloodStainedShackle | Blood-Stained Shackle | Artifact | 600 | An artifact wrought of vile magic, when placed on a victim, the victim suffers 100 years of torment, breaking their will. | Converts target to colony ideology, breaks will completely. Adds TorturedSoul hediff. |
@@ -11,21 +12,7 @@ This page catalogs all special items available in the mod.
 | Artifact_EnchantScrollOfDragonKind | Enchantment: Dragonkind | Artifact (Scroll) | 600 | A magical scroll containing the power of dragonkind. | Applies DragonKind enchantment to targeted item. Consumed on use. |
 | MagicAndMyths_SmallHealthPotion | Health Potion (Small) | Artifact (Potion) | 600 | A small potion that cures wounds, but not illnesses or addictions. | Heals 30 HP. Can be drunk directly or thrown for AoE healing (3 tile radius, max 4 targets). |
 
-## How to Use Artifacts
 
-Different artifacts have different usage methods:
-- **Equipment**: Some artifacts must be equipped in specific slots
-- **Use on target**: Some require selecting a target (pawn or item)
-- **Direct use**: Some can be used directly from inventory
-- **Throwable**: Some can be thrown for area effects
-
-## Finding Artifacts
-
-Artifacts can be obtained through:
-- Dungeon exploration
-- Quest rewards
-- Trading with specific factions
-- Crafting (if applicable)
 
 ---
 
