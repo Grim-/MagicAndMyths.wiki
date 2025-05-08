@@ -1,4 +1,4 @@
-# Welcome to the [Mod Name] Wiki
+# Welcome to the [Magic And Myths] Wiki
 
 This wiki provides detailed information about all the systems and features in our Rimworld mod. Navigate through the sections below to learn more about each component.
 
