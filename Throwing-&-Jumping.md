@@ -11,9 +11,11 @@ The throwing mechanic allows pawns to hurl objects at targets, creating new tact
 - **Action Access**: Available to all pawns through the action menu or hotkey
 - **Valid Throwables**: Items from inventory, equipment, or objects on the ground
 - **Range Calculation**: Based on the pawn's strength score and item weight
-- **Targeting**: Similar to ranged weapons, with trajectory prediction
 
 ### Special Cases
+
+#### Pawns
+- Pawns can be thrown also, throwing a non friendly pawn requires passing a contested strength check.
 
 #### Weapons with [Throwing] Enchantment
 
