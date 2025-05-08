@@ -12,7 +12,7 @@
 
 | ID | Name | Type | Market Value | Description | Effect |
 |---|---|---|:---:|---|---|
-| Apparel_CloakOfLevitation | Cloak of levitation | Artifact | 600 | A long cape of elegant design. It billows gently, enchanted to allow the user to fly |
+| Apparel_CloakOfLevitation | Cloak of levitation | Artifact | 600 | A long cape of elegant design. It billows gently, enchanted to allow the user to fly Grants flight|
 
 
 
