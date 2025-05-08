@@ -1,0 +1,1 @@
+Magical Tattoos are powerful versions of enchanments only applicable to pawns.
