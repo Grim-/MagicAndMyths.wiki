@@ -5,6 +5,7 @@ This wiki provides detailed information about all the systems and features in ou
 ## Core Systems
 
 * [Enchantments](./Enchantments) - Learn how the enchantment system works, including available enchants and how to apply them
+* [Items](./Items) - Discover items in the mod and how to use them
 * [Tomes](./Tomes) - Discover the various tomes in the mod and how to use them
 * [Transformations](./Transformations) - Understand the transformation system and its effects
 * [Abilities](./Abilities) - Explore all available abilities and how to acquire them
