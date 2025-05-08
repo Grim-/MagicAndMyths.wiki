@@ -1,4 +1,4 @@
-## Consumeables Table
+## Consumeable
 
 
 | ID | Name | Type | Market Value | Description | Effect |
@@ -7,7 +7,7 @@
 
 
 
-## Apparel Table
+## Apparel
 
 
 | ID | Name | Type | Market Value | Description | Effect |
@@ -16,7 +16,7 @@
 
 
 
-## Weapon Table
+## Weapon
 
 
 | ID | Name | Type | Market Value | Description | Effect |
@@ -24,7 +24,7 @@
 | Artifact_BloodStainedShackle | Blood-Stained Shackle | Artifact | 600 | An artifact wrought of vile magic, when placed on a victim, the victim suffers 100 years of torment, breaking their will. |
 
 
-## Artifacts Table
+## Artifact
 
 
 | ID | Name | Type | Market Value | Description | Effect |
