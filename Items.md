@@ -12,7 +12,7 @@
 
 | ID | Name | Type | Market Value | Description | Effect |
 |---|---|---|:---:|---|---|
-| Artifact_BloodStainedShackle | Blood-Stained Shackle | Artifact | 600 | An artifact wrought of vile magic, when placed on a victim, the victim suffers 100 years of torment, breaking their will. |
+| Apparel_CloakOfLevitation | Cloak of levitation | Artifact | 600 | A long cape of elegant design. It billows gently, enchanted to allow the user to fly |
 
 
 
