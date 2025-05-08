@@ -1,6 +1,4 @@
-# Items
-
-This page catalogs all special items available in the mod.
+# Artifacts
 
 ## Artifacts Table
 
