@@ -16,15 +16,11 @@ Enchantments fall into 5 distinct categories, which determine what items they ca
 
 Enchantments offer a wide variety of effects, including but not limited to:
 
-### Equipment Stat Modifications
+### Equipment & Pawn Stat Modifications
 - Fixed stat bonuses (e.g., +20% damage)
 - Variable stat modifications (e.g., bonuses that change based on time of day)
 - Conditional stat changes (e.g., more effective against certain enemy types)
 
-### PawnStat Modifications
-- Fixed stat bonuses (e.g., +20% damage)
-- Variable stat modifications (e.g., bonuses that change based on time of day)
-- Conditional stat changes (e.g., more effective against certain enemy types)
 
 ### Combat Effects
 - Damage reflection (returns a portion of damage to attackers)
