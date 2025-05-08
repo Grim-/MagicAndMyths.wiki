@@ -24,6 +24,7 @@ Enchantments offer a wide variety of effects, including but not limited to:
 ### Combat Effects
 - Damage reflection (returns a portion of damage to attackers)
 - Extra damage on successful hits
+- Apply Hediffs and other effects on successful hits
 - Chain lightning and area damage effects
 - Protective shields and barriers
 
