@@ -52,20 +52,17 @@ The mod includes several elemental damage types and corresponding hediffs that p
 - Can form permanent scars
 - Duration: 6,000 ticks (100 seconds)
 
-**Combo Reactions**:
-- Not shown in the example, but may have specific interactions
 
 ### Acid
 
 **Hediff**: Acid Burn
 - Deals damage over time
 - Progressively reduces armor as it damages the pawn
-- Further details not provided in the XML examples
 
 ### Frost
 
 **Hediff**: Chill Blaines
-- Further details not provided in the XML examples
+- Reduces manipulation, slightly reduces armour
 
 ## Special Reactive Hediffs
 
@@ -75,15 +72,6 @@ Beyond the basic elements, the mod includes special curse hediffs with unique re
 
 When a pawn affected by this curse takes physical damage, a portion of that damage is reflected to all surrounding targets. This creates dangerous situations where attacking a cursed pawn can harm allies nearby.
 
-## Tactical Applications
-
-The combo system creates interesting tactical considerations:
-
-- Applying Wet to enemies makes them vulnerable to devastating Lightning attacks
-- Certain weapon enchantments can apply elemental hediffs, setting up combo opportunities
-- Some abilities can exploit existing hediffs for increased effectiveness
-- Environmental factors (rain, standing in water) can create natural combo conditions
-- Some enemies have natural resistances or vulnerabilities to specific elemental combinations
 
 ## Using Combos Effectively
 
