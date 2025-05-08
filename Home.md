@@ -26,7 +26,6 @@ This wiki provides detailed information about all the systems and features in ou
 
 ## Contributing
 
-* [Reporting Bugs](./Reporting-Bugs) - How to report bugs effectively
 * [Suggestions](./Suggestions) - Share your ideas for improving the mod
 
 ---
