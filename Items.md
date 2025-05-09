@@ -1,10 +1,8 @@
 ## Consumeable
 
-
 | ID | Name | Type | Market Value | Description | Effect |
 |---|---|---|:---:|---|---|
 | Apparel_CloakOfLevitation | Cloak of levitation | Artifact | 600 | A long cape of elegant design. It billows gently, enchanted to allow the user to fly | Grants flight |
-
 
 
 ## Apparel
@@ -14,14 +12,20 @@
 |---|---|---|:---:|---|---|
 | Apparel_CloakOfLevitation | Cloak of levitation | Artifact | 600 | A long cape of elegant design. It billows gently, enchanted to allow the user to fly | Grants flight |
 
+## Tomes
+
+
+| ID | Name | Type | Description | Effect |
+|---|---|---|:---:|---|---|
+| Apparel_CloakOfLevitation | Cloak of levitation | Artifact | A long cape of elegant design. It billows gently, enchanted to allow the user to fly | Grants flight |
 
 
 ## Weapon
 
 
-| ID | Name | Type | Market Value | Description | Effect |
+| ID | Name | Type | Description | Effect |
 |---|---|---|:---:|---|---|
-| Apparel_CloakOfLevitation | Cloak of levitation | Artifact | 600 | A long cape of elegant design. It billows gently, enchanted to allow the user to fly | Grants flight |
+| Apparel_CloakOfLevitation | Cloak of levitation | Artifact | A long cape of elegant design. It billows gently, enchanted to allow the user to fly | Grants flight |
 
 
 ## Artifact
@@ -41,5 +45,5 @@
 *Template for adding new artifacts:*
 
 ```
-| DefName | Display Name | Type | Value | Brief description | What it does when used |
+| ID | Name | Type | Description | Effect |
 ```
