@@ -15,7 +15,8 @@ Enchantments fall into 5 distinct categories, which determine what items they ca
 
 | ID | Name | Category | Description | Effects |
 |---|---|:---:|---|---|
-| Enchant_DragonKind | Enchantment of Dragonkind | General | Ancient magic infused with dragon essence that radiates warmth | +0.1 Sharp armor rating; Complete immunity to fire (Flammability factor 0) |
+| Enchant_DragonKind | Enchantment of Dragonkind | General | Ancient magic infused with dragon essence that radiates warmth | +0.1 Sharp armor rating;
+ Complete immunity to fire (Flammability factor 0) |
 | Enchant_Faetouched | Enchantment of the fae touched | General | Celestial blessing that varies with day/night | Daylight-variable effects: Move speed (0-2x); Tame animal chance (0.04-1x); Plant harvest yield (0.01-0.4x); Grants fairy wings |
 | Enchant_Sunlight | Enchantment of Sunlight | General | Celestial energy that creates golden aura during day, weakens at night | Multiple daylight-variable effects: Limb HP (0-10x); Strength (-0.4-10x); Sharp armor (0-10x); Blunt armor (0-10x); Heat armor (0-10x) |
 | Enchant_Vicious | Enchantment: Vicious | Melee Weapon | A weapon enchantment | Adds 5 burn damage on hit |
