@@ -8,9 +8,9 @@
 ## Apparel
 
 
-| ID | Name | Type | Description | Effect |
-|---|---|:---:|---|---|
-| Apparel_CloakOfLevitation | Cloak of levitation | Artifact | 600 | A long cape of elegant design. It billows gently, enchanted to allow the user to fly | Grants flight |
+| ID | Type | Description | Effect |
+|---|:---:|---|---|
+| Cloak of levitation ID : (Apparel_CloakOfLevitation) | Artifact | 600 | A long cape of elegant design. It billows gently, enchanted to allow the user to fly | Grants flight |
 
 ## Tomes
 
