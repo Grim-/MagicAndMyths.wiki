@@ -17,7 +17,9 @@
 
 | ID | Name | Type | Description | Effect |
 |---|---|:---:|---|---|
-| Apparel_CloakOfLevitation | Cloak of levitation | Artifact | A long cape of elegant design. It billows gently, enchanted to allow the user to fly | Grants flight |
+| MagicAndMyths_BookOfFaeSecrets | Tome of Fae Secrets | Magical Tome | MagicalTomeFireball | Provides weather manipulation ability (MagicAndMyths_ChangeWeather); includes Faetouched enchantment and allows up to 3 enchantments total |
+| MagicalTomeFireball | MagicalTomeFireball | Magical Tome | MagicalTomeFireball | Provides three fire-based abilities: MagicAndMyths_SoveriegnsHandThrow, MagicAndMyths_Pyroball, and MagicAndMyths_Fireball |
+
 
 
 ## Weapon
