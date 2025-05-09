@@ -12,6 +12,7 @@ Enchantments fall into 5 distinct categories, which determine what items they ca
 - **Weapon (Ranged)** - Can only be applied to ranged weapons
 - **Armour** - Can only be applied to armor items
 
+## Enchants
 
 | ID | Name | Category | Description | Effects |
 |---|---|:---:|---|---|
