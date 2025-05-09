@@ -21,6 +21,14 @@ Enchantments fall into 5 distinct categories, which determine what items they ca
 | Enchant_Vicious | Enchantment: Vicious | Melee Weapon | A weapon enchantment | Adds 5 burn damage on hit |
 | Enchant_VolatileEnergies | Enchantment of Volatile Energies | General | Unstable energies that surround bearer with purple light | Reflects damage back to attackers |
 
+## How to Apply Enchantments
+
+Enchantments can be applied through several methods:
+
+1. **Enchantment Scrolls** - Single-use items that apply a specific enchantment (example: Enchantment: Dragonkind)
+2. **Enchanting Table** - A workbench that allows skilled enchanters to apply enchantments --- TBD
+3. **Quest Rewards** - Some quests may reward pre-enchanted items
+
 ## Effects
 
 Enchantments offer a wide variety of effects, including but not limited to:
@@ -48,37 +56,6 @@ Enchantments offer a wide variety of effects, including but not limited to:
 - Applies hediffs (health conditions) to the wearer
 - Adds temporary or permanent genes
 - Grants or modifies traits
-
-## How to Apply Enchantments
-
-Enchantments can be applied through several methods:
-
-1. **Enchantment Scrolls** - Single-use items that apply a specific enchantment (example: Enchantment: Dragonkind)
-2. **Enchanting Table** - A workbench that allows skilled enchanters to apply enchantments --- TBD
-3. **Quest Rewards** - Some quests may reward pre-enchanted items
-
-## Stacking Rules
-
-- Most items can have up to [X] enchantments applied
-- Some powerful enchantments may restrict additional enchantments
-- Certain enchantment combinations may be incompatible
-
-## List of Enchantments
-
-| Name | Category | Effect | Notes |
-|---|---|---|---|
-| Dragonkind | Weapon (Melee) | Grants fire damage and intimidation aura | Found on scrolls in dungeons |
-| [Other enchantment] | [Category] | [Effect] | [Notes] |
-| [Other enchantment] | [Category] | [Effect] | [Notes] |
-
-## Enchantment Rarity
-
-Enchantments are classified by rarity, which affects both their power and how difficult they are to find:
-
-- **Common** - Basic enchantments with modest effects
-- **Uncommon** - Stronger effects that provide significant advantages
-- **Rare** - Powerful effects that can significantly change gameplay
-- **Legendary** - Game-changing effects that are extremely difficult to obtain
 
 ---
 
