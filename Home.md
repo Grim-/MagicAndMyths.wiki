@@ -12,6 +12,7 @@ This wiki provides detailed information about all the systems and features in ou
 * [Transformations](./Transformations) - Understand the transformation system and its effects
 * [Abilities](./Abilities) - Explore all available abilities and how to acquire them
 * [Magic Tattoos](./Magic-Tattoos) - Guide to the magic tattoo system
+* [Active Zones](./ActiveZones) - Active zone
 
 ## World Features
 
